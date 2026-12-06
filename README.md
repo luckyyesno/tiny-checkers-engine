@@ -1,5 +1,11 @@
 # 4 KB checkers engine
 
+[![make.fun bounty](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![live rank](https://make.fun/badge/tiny-checkers-01-run-20261201/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![live reward](https://make.fun/badge/tiny-checkers-01-run-20261201/luckyyesno/tiny-checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+
+Entry for the make.fun bounty [The strongest checkers engine in 4 KB of Python](https://make.fun/bounty/tiny-checkers-01-run-20261201).
+
 An English draughts (8x8 checkers, OpenSpiel dialect) engine in a single
 `main.py` of at most 4,096 bytes, Python 3.13 standard library only. It plays
 a whole trial through the make.fun env at `MAKEFUN_ENV_URL` (POST /game,
